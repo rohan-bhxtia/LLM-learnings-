@@ -25,5 +25,5 @@ def generate_answer(query, context):
         model="gemini-3.6-flash",
         contents=prompt
     )
-
+# naa
     return response.text
