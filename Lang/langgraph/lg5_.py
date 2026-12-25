@@ -10,6 +10,6 @@ snap = graph.get_state(cfg)              # .values (state), .next (what runs nex
 for s in graph.get_state_history(cfg):   # newest first: every checkpoint
     print(s.config["configurable"]["checkpoint_id"], s.next)
 graph.update_state(cfg, {"line": 43})    # edit state as if a node had written it
-
+##S
 from langgraph.store.memory import InMemoryStore
 graph = builder.compile(checkpointer=InMemorySaver(), store=InMemoryStore())
